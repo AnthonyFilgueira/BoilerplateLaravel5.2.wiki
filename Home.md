@@ -28,7 +28,7 @@
 * Multi-Idioma
 * CRUD de Usuarios con Paginación 
 * Users(Admin,Client)
-* Sección de Modificación de tu Perfil
+* Sección de Modificación de tu Perfil de Usuario
 * Distribucion de Layouts y Menu Indiviual para cada tipo de usuario
 * Footer
 
